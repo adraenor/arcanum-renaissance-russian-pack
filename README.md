@@ -10,15 +10,17 @@ The pack translates the interface and the Arcanum campaign, including the tutori
 
 With Renaissance 2.6.0 and 2.6.1, use the Modern UI for Cyrillic. If text becomes unreadable after F9, press F9 again.
 
-## Build version 1.0.2
+## Build version 1.0.3
 
-The tested compatibility range is **2.6.0–2.6.1**. Use Python 3.10 or later, the original [1.0.1 ZIP](../../releases/download/v1.0.1/arcanum-ru-1.0.1.zip) and a checkout of [Arcanum Renaissance](https://github.com/adraenor/arcanum-modern).
+The launcher allows this pack on Renaissance **2.6.0–2.9.9** (inclusive). Testing covered **2.6.0 and 2.6.1**; later versions in that range are allowed, not tested.
+
+Use Python 3.10 or later, the original [1.0.1 ZIP](../../releases/download/v1.0.1/arcanum-ru-1.0.1.zip) and a checkout of [Arcanum Renaissance](https://github.com/adraenor/arcanum-modern).
 
 ```sh
 python3 build.py arcanum-ru-1.0.1.zip ../arcanum-modern
 ```
 
-The script checks the original ZIP against its pinned SHA-256, applies `translations/` in a temporary directory and runs the official pack builder. It preserves the original notices. Publish `dist/arcanum-ru-1.0.2.zip` and `dist/SHA256SUMS.txt` together, then update the Renaissance catalogue with the new metadata and checksum.
+The script checks the original ZIP against its pinned SHA-256, applies `translations/` in a temporary directory and runs the official pack builder. It preserves the original notices. Publish `dist/arcanum-ru-1.0.3.zip` and `dist/SHA256SUMS.txt` together, then update the Renaissance catalogue with the new metadata and checksum.
 
 ## Credits
 
