@@ -1,11 +1,11 @@
 # Russian language pack for Arcanum Renaissance
 
-Version 1.0.0 translates the Modern interface and the Arcanum campaign. The game itself is not included.
+Version 1.0.1 translates the Modern interface and the Arcanum campaign. The game itself is not included.
 
 ## Install
 
-1. Use [Arcanum Modern 2.6.0](https://github.com/adraenor/arcanum-modern/releases/tag/v2.6.0) with an English Arcanum installation, UAP 2.0.2 and hotfix 1.2.0. This release's compatibility range is exactly **2.6.0**.
-2. Download `arcanum-ru-1.0.0.zip` from [Releases](../../releases/tag/v1.0.0), not GitHub's automatic “Source code” archive.
+1. Use Arcanum Modern 2.6.0 or [2.6.1](https://github.com/adraenor/arcanum-modern/releases/tag/v2.6.1) with an English Arcanum installation, UAP 2.0.2 and hotfix 1.2.0. This release's compatibility range is **2.6.0–2.6.1**.
+2. Download `arcanum-ru-1.0.1.zip` from [Releases](../../releases/tag/v1.0.1), not GitHub's automatic “Source code” archive.
 3. In the launcher, open **Languages → Import**, choose the ZIP without extracting it, and select the imported language.
 
 ## Known limitation
