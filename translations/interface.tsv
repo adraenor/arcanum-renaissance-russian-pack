@@ -30,3 +30,7 @@ Up/down: row · Left/right: adjust · LB/RB: tabs	Вверх/вниз: стро�
 W	З
 en	ru
 fallback	запасной
+Email for replies (optional)	Почта для ответа (необязательно)
+Enter a valid email address or leave it blank.	Введите корректный адрес электронной почты или оставьте поле пустым.
+Clicking Send emails your message and launcher version to the Arcanum Renaissance developer through Amazon Web Services. If you enter an email address, the developer can reply to it. Your message and any address you provide are kept only in the developer’s mailbox.	При нажатии «Отправить» разработчик Arcanum Renaissance получит ваше сообщение и версию программы запуска через Amazon Web Services. Если вы укажете электронную почту, разработчик сможет вам ответить. Сообщение и указанный адрес хранятся только в почтовом ящике разработчика.
+Keep personal information out of the message. No logs, saves or computer identifiers are attached. The connection requires your IP address, but the feedback service does not record it in application logs.	Не указывайте личные данные в сообщении. Журналы, сохранения и идентификаторы компьютера не прилагаются. Для подключения нужен ваш IP-адрес, но служба обратной связи не записывает его в журналы приложения.
