@@ -1,11 +1,11 @@
-%s: assign a quick slot. %s: use or transfer. L3: take all loot or end turn. R3: next target. Map: left stick. %s / %s / Start: skip a movie.	%s: назначить быструю ячейку. %s: использовать или передать. L3: забрать всё или завершить ход. R3: следующая цель. Карта: левый стик. %s / %s / Start: пропустить ролик.
+%s: assign a quick slot. %s: use or transfer. L3: take all loot or end turn. R3: next target. Map: left stick. %s / %s / Start: skip a movie.	%s: привязать к быстрой ячейке. %s: использовать или передать. L3: забрать всё или завершить ход. R3: следующая цель. Карта: левый стик. %s / %s / Start: пропустить ролик.
 ARCANUM_UI_LANGUAGE controls the language.	Язык задан переменной ARCANUM_UI_LANGUAGE.
 Cancelling language change…	Отмена смены языка…
 Changes unavailable	Изменения недоступны
 Click Player below the guard’s portrait to control your hero again.	Чтобы снова управлять героем, нажмите «Персонаж» под портретом стражника.
 Click near the fireplace to move the guard there.	Щёлкните рядом с камином, чтобы стражник подошёл к нему.
 Close the panel [B] to return to your character.	Закройте панель [B], чтобы вернуться к своему персонажу.
-Close the panel [B]. Press Start and open Options. Under Graphics, set Camera mode to Free or Follow Camera, then return to the game [B].	Закройте панель [B]. Нажмите Start и откройте настройки. В разделе «Графика» выберите режим камеры «Свободная» или «Следящая» и вернитесь в игру [B].
+Close the panel [B]. Press Start and open Options. Under Graphics, set Camera mode to Free or Follow Camera, then return to the game [B].	Закройте панель [B]. Нажмите Start и откройте «Опции». В разделе «Графика» выберите режим камеры «Свободная» или «Следящая» и вернитесь в игру [B].
 Close the panel to return to your character.	Закройте панель, чтобы вернуться к своему персонажу.
 Confirm / Back	Подтвердить / Назад
 Download & select	Скачать и выбрать
@@ -21,7 +21,7 @@ Language selected	Язык выбран
 List changed. Please select again.	Список изменился. Выберите ещё раз.
 Manage languages…	Управление языками…
 Move the guard towards the fireplace with the left stick.	Левым стиком подведите стражника к камину.
-Press Escape and open Options. Under Graphics, set Camera mode to Free or Follow Camera, then return to the game.	Нажмите Esc и откройте настройки. В разделе «Графика» выберите режим камеры «Свободная» или «Следящая» и вернитесь в игру.
+Press Escape and open Options. Under Graphics, set Camera mode to Free or Follow Camera, then return to the game.	Нажмите Esc и откройте «Опции». В разделе «Графика» выберите режим камеры «Свободная» или «Следящая» и вернитесь в игру.
 S	Ю
 Saved language unavailable	Сохранённый язык недоступен
 Select Player [A] below the guard’s portrait to control your hero again.	Выберите «Персонаж» [A] под портретом стражника, чтобы снова управлять героем.
