@@ -12,7 +12,7 @@ With Renaissance 2.6.0 and 2.6.1, use the Modern UI for Cyrillic. If text become
 
 ## Build version 1.0.2
 
-The compatibility range is **2.6.0–2.99.99**. Use Python 3.10 or later, the original [1.0.1 ZIP](../../releases/download/v1.0.1/arcanum-ru-1.0.1.zip) and a checkout of [Arcanum Renaissance](https://github.com/adraenor/arcanum-modern).
+The tested compatibility range is **2.6.0–2.6.1**. Use Python 3.10 or later, the original [1.0.1 ZIP](../../releases/download/v1.0.1/arcanum-ru-1.0.1.zip) and a checkout of [Arcanum Renaissance](https://github.com/adraenor/arcanum-modern).
 
 ```sh
 python3 build.py arcanum-ru-1.0.1.zip ../arcanum-modern
