@@ -25,8 +25,10 @@ Press Escape and open Options. Under Graphics, set Camera mode to Free or Follow
 S	Ю
 Saved language unavailable	Сохранённый язык недоступен
 Select Player [A] below the guard’s portrait to control your hero again.	Выберите «Персонаж» [A] под портретом стражника, чтобы снова управлять героем.
+Sellable	На продажу
 Unavailable	Недоступно
 Up/down: row · Left/right: adjust · LB/RB: tabs	Вверх/вниз: строка · Влево/вправо: изменить · LB/RB: вкладки
 W	З
 en	ru
 fallback	запасной
+“!” means the merchant is short on gold.	«!» означает, что у торговца не хватает золота.
