@@ -1,16 +1,24 @@
 # Russian language pack for Arcanum Renaissance
 
-Version 1.0.1 translates the Modern interface and the Arcanum campaign. The game itself is not included.
+The pack translates the interface and the Arcanum campaign, including the tutorial and Woodland House. Voices stay in English.
 
 ## Install
 
-1. Use Arcanum Modern 2.6.0 or [2.6.1](https://github.com/adraenor/arcanum-modern/releases/tag/v2.6.1) with an English Arcanum installation, UAP 2.0.2 and hotfix 1.2.0. This release's compatibility range is **2.6.0–2.6.1**.
-2. Download `arcanum-ru-1.0.1.zip` from [Releases](../../releases/tag/v1.0.1), not GitHub's automatic “Source code” archive.
-3. In the launcher, open **Languages → Import**, choose the ZIP without extracting it, and select the imported language.
+1. Use the English edition with UAP 2.0.2 and Hotfixes 1.2.0 installed through Renaissance.
+2. Open **Game language → Manage languages… → Refresh**. Choose **Русский · Download & select** in **Game language**. The launcher sets UTF-8 automatically.
+3. For offline installation, download the ZIP matching your launcher catalogue from [Releases](../../releases). Place it in `modern-ui/language-packs/`, open **Manage languages…** and choose **Import**. On Renaissance 2.6.0 use **Languages**.
 
-## Known limitation
+With Renaissance 2.6.0 and 2.6.1, use the Modern UI for Cyrillic. If text becomes unreadable after F9, press F9 again.
 
-Use the **Modern UI**. Some Cyrillic text is unreadable in the Classic UI after pressing F9. Press F9 again to return to Modern.
+## Build version 1.0.2
+
+The compatibility range is **2.6.0–2.99.99**. Use Python 3.10 or later, the original [1.0.1 ZIP](../../releases/download/v1.0.1/arcanum-ru-1.0.1.zip) and a checkout of [Arcanum Renaissance](https://github.com/adraenor/arcanum-modern).
+
+```sh
+python3 build.py arcanum-ru-1.0.1.zip ../arcanum-modern
+```
+
+The script checks the original ZIP against its pinned SHA-256, applies `translations/` in a temporary directory and runs the official pack builder. It preserves the original notices. Publish `dist/arcanum-ru-1.0.2.zip` and `dist/SHA256SUMS.txt` together, then update the Renaissance catalogue with the new metadata and checksum.
 
 ## Credits
 
