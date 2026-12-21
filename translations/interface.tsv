@@ -1,4 +1,14 @@
 %s: assign a quick slot. %s: use or transfer. L3: take all loot or end turn. R3: next target. Map: left stick. %s / %s / Start: skip a movie.	%s: привязать к быстрой ячейке. %s: использовать или передать. L3: забрать всё или завершить ход. R3: следующая цель. Карта: левый стик. %s / %s / Start: пропустить ролик.
+%s: quick slot. %s: use or transfer. L3: take all, end turn or switch member. R3: next target. Inventory: LT/RT filter. Map: left stick. %s / %s / Start: skip a movie.	%s: быстрая ячейка. %s: использовать или передать. L3: забрать всё, завершить ход или сменить персонажа. R3: следующая цель. Инвентарь: LT/RT — фильтр. Карта: левый стик. %s / %s / Start: пропустить ролик.
+Assign quick slot · LB/RB: member · LT/RT: filter	Быстрая ячейка · LB/RB: персонаж · LT/RT: фильтр
+Assign quick slot · LB/RB: scroll · LT/RT: filter	Быстрая ячейка · LB/RB: прокрутка · LT/RT: фильтр
+Assign quick slot · LT/RT: filter	Быстрая ячейка · LT/RT: фильтр
+Click to control	Нажмите для управления
+Click your hero’s portrait at the top left to take control again.	Нажмите на портрет героя в левом верхнем углу, чтобы снова управлять им.
+Controlled	Под управлением
+LB: quick slots · RB: menus · LT / RT: zoom · L3: switch member · Start: pause	LB: ячейки · RB: меню · LT / RT: масштаб · L3: персонаж · Start: пауза
+Press L3 to switch back to your hero.	Нажмите L3, чтобы снова управлять героем.
+Press L3 to switch to the guard, then move him towards the fireplace with the left stick.	Нажмите L3, чтобы переключиться на стражника, и подведите его к камину левым стиком.
 ARCANUM_UI_LANGUAGE controls the language.	Язык задан переменной ARCANUM_UI_LANGUAGE.
 Cancelling language change…	Отмена смены языка…
 Changes unavailable	Изменения недоступны
