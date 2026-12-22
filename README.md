@@ -10,9 +10,11 @@ The pack translates the interface and the Arcanum campaign, including the tutori
 
 With Renaissance 2.6.0 and 2.6.1, use the Modern UI for Cyrillic. If text becomes unreadable after F9, press F9 again.
 
-## Build version 1.0.4
+## Build version 1.0.5
 
 The launcher allows this pack on Renaissance **2.6.0–2.9.9** (inclusive). Earlier testing covered **2.6.0 and 2.6.1**. For the **2.6.3** candidate, Adraenor reported a local build covering all 1,187 exported interface keys, and the project architect reviewed the added strings. No in-game testing is claimed for 1.0.4.
+
+For 1.0.5, the independent source review confirmed that all 48 added interface keys from [#11](../../pull/11) are present in the 1,235-key export of [engine commit `281f3b4c`](https://github.com/adraenor/arcanum-modern/commit/281f3b4c524659d568e9fcc7621db0e8c6e62080). Adraenor reported checking all 48 lookups and keyboard settings at 100% and 150% text size on macOS before the version bump. This is not independent in-game acceptance of 1.0.5.
 
 Use Python 3.10 or later, the original [1.0.1 ZIP](../../releases/download/v1.0.1/arcanum-ru-1.0.1.zip) and a checkout of [Arcanum Renaissance](https://github.com/adraenor/arcanum-modern).
 
@@ -20,7 +22,7 @@ Use Python 3.10 or later, the original [1.0.1 ZIP](../../releases/download/v1.0.
 python3 build.py arcanum-ru-1.0.1.zip ../arcanum-modern
 ```
 
-The script checks the original ZIP against its pinned SHA-256, applies `translations/` in a temporary directory and runs the official pack builder. It preserves the original notices. Publish `dist/arcanum-ru-1.0.4.zip` and `dist/SHA256SUMS.txt` together, then update the Renaissance catalogue with the new metadata and checksum.
+The script checks the original ZIP against its pinned SHA-256, applies `translations/` in a temporary directory and runs the official pack builder. It preserves the original notices. Publish `dist/arcanum-ru-1.0.5.zip` and `dist/SHA256SUMS.txt` together, then update the Renaissance catalogue with the new metadata and checksum.
 
 ## Credits
 
