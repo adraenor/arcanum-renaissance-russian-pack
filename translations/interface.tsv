@@ -50,3 +50,51 @@ Email for replies (optional)	Почта для ответа (необязате�
 Enter a valid email address or leave it blank.	Введите корректный адрес электронной почты или оставьте поле пустым.
 Clicking Send emails your message and launcher version to the Arcanum Renaissance developer through Amazon Web Services. If you enter an email address, the developer can reply to it. Your message and any address you provide are kept only in the developer’s mailbox.	При нажатии «Отправить» разработчик Arcanum Renaissance получит ваше сообщение и версию программы запуска через Amazon Web Services. Если вы укажете электронную почту, разработчик сможет вам ответить. Сообщение и указанный адрес хранятся только в почтовом ящике разработчика.
 Keep personal information out of the message. No logs, saves or computer identifiers are attached. The connection requires your IP address, but the feedback service does not record it in application logs.	Не указывайте личные данные в сообщении. Журналы, сохранения и идентификаторы компьютера не прилагаются. Для подключения нужен ваш IP-адрес, но служба обратной связи не записывает его в журналы приложения.
+Show / hide HUD	Показать / скрыть интерфейс
+AP	ОД
+Action in progress	Действие выполняется
+After approach	После сближения
+Combat log	Журнал боя
+Could not display this image.	Не удалось отобразить изображение.
+Could not open the file picker.	Не удалось открыть окно выбора файла.
+Could not prepare the portrait.	Не удалось подготовить портрет.
+Critical failure chance	Шанс критической неудачи
+Critical failure severity	Тяжесть критической неудачи
+Critical hit chance	Шанс критического удара
+Critical hit severity	Сила критического удара
+Electrical resistance	Сопротивление электричеству
+End turn	Завершить ход
+Enemy turn	Ход противника
+Experience gain	Получаемый опыт
+Fatigue	Усталость
+Fire resistance	Сопротивление огню
+General reaction	Общая реакция
+Import failed. Check that the data/portrait folder is writable.	Не удалось импортировать портрет. Проверьте права на запись в папку data/portrait.
+Magic resistance	Сопротивление магии
+Maintained spells	Поддерживаемые заклинания
+Maximum fatigue	Максимум очков усталости
+Maximum health	Максимум здоровья
+Move	Перемещение
+Move down	Движение вниз
+Move left	Движение влево
+Move right	Движение вправо
+Move up	Движение вверх
+Negative reactions	Отрицательные реакции
+No path / blocked	Путь преграждён
+Out of range	Вне досягаемости
+Physical resistance	Сопротивление физическому урону
+Poison resistance	Сопротивление яду
+Positive reactions	Положительные реакции
+Round	Раунд
+The catalogue already contains 999 custom portraits.	В каталоге уже 999 пользовательских портретов.
+The catalogue changed or has gaps in its numbering. Check userport.mes and restart the game.	Каталог изменился или в нумерации есть пропуски. Проверьте userport.mes и перезапустите игру.
+Unreadable or oversized image. PNG, JPEG or BMP; up to 8,192 pixels per side, 24 megapixels and 64 MB.	Изображение не читается или слишком велико. Используйте PNG, JPEG или BMP до 8192 пикселей по каждой стороне, 24 Мп и 64 МБ.
+attribute not supported for a background	Этот параметр недоступен для предыстории.
+expected +, -, *, /, min or max	Ожидается оператор +, -, *, /, min или max.
+invalid multiplier or divisor (0..10; divisor cannot be zero)	Множитель или делитель должен быть от 0 до 10. Делить на ноль нельзя.
+invalid number (-10000 to 10000)	Введите число от -10000 до 10000.
+percentage must be between -99 and 1000	Введите процент от -99 до 1000.
+text too long	Слишком длинный текст.
+too many effects	Слишком много эффектов.
+unexpected text after number	Лишний текст после числа.
+unknown attribute	Неизвестный параметр.
