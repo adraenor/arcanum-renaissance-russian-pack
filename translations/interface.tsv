@@ -100,7 +100,14 @@ unexpected text after number	Лишний текст после числа.
 unknown attribute	Неизвестный параметр.
 %s more space is needed.	Не хватает %s.
 %s more space is needed. Clear a box or free some space.	Не хватает %s. Снимите галочку или освободите место.
+Back	Назад
+Back to options	Назад к настройкам
+Checking and preparing…	Проверка и подготовка…
+Error code: %d (0x%08X)	Код ошибки: %d (0x%08X)
 Free space could not be checked. Trying again…	Не удалось проверить свободное место. Пробуем снова…
+Generation stopped; you can resume here.	Создание остановлено. Продолжить можно здесь.
+HD maps are ready.	HD-карты готовы.
+Log: modern-ui/.map-work/generation.log	Журнал: modern-ui/.map-work/generation.log
 Movies cannot be installed safely on this type of drive.	На диск этого типа нельзя безопасно установить ролики.
 %s of %s	%s из %s
 %u MB	%u МБ
@@ -131,11 +138,15 @@ No connection	Нет соединения
 No connection. The downloaded part is kept.	Нет соединения. Скачанное сохранено.
 Not enough disk space.	Не хватает места на диске.
 Not installed	Не установлены
+Play now	Играть сейчас
+Preparation could not be completed.	Не удалось завершить подготовку.
 Prepare %s	Подготовить: %s
 Prepare maps, add or delete movies.	Подготовка карт, загрузка и удаление роликов.
 Preparing improved graphics	Подготовка улучшенной графики
 Ready	Готово
 Refusing or changing the size deletes %s already received.	Отказ или другой размер удалит уже загруженное: %s.
+Skip and don’t ask again	Пропустить и больше не спрашивать
+Start generation…	Начать создание…
 Suits this screen	Подходит для этого экрана
 The files could not be deleted.	Не удалось удалить файлы.
 The downloaded file is damaged.	Скачанный файл повреждён.
