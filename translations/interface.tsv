@@ -101,6 +101,7 @@ unknown attribute	Неизвестный параметр.
 %s more space is needed.	Не хватает %s.
 %s more space is needed. Clear a box or free some space.	Не хватает %s. Снимите галочку или освободите место.
 Free space could not be checked. Trying again…	Не удалось проверить свободное место. Пробуем снова…
+Movies cannot be installed safely on this type of drive.	На диск этого типа нельзя безопасно установить ролики.
 %s of %s	%s из %s
 %u MB	%u МБ
 %u.%u GB	%u,%u ГБ
