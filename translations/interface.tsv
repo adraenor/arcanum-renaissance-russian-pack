@@ -98,6 +98,7 @@ text too long	Слишком длинный текст.
 too many effects	Слишком много эффектов.
 unexpected text after number	Лишний текст после числа.
 unknown attribute	Неизвестный параметр.
+%s more space is needed.	Не хватает %s.
 %s more space is needed. Clear a box or free some space.	Не хватает %s. Снимите галочку или освободите место.
 %s of %s	%s из %s
 %u MB	%u МБ
