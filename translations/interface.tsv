@@ -20,7 +20,6 @@ Close the panel to return to your character.	Закройте панель, чт
 Confirm / Back	Подтвердить / Назад
 Download & select	Скачать и выбрать
 Downloading language…	Загрузка языкового пакета…
-Edge scroll speed	Прокрутка у края
 Environment override	Задано переменной окружения
 Game language	Язык игры
 Generate (about 8 GB)	Создать (около 8 ГБ)
@@ -99,3 +98,4 @@ text too long	Слишком длинный текст.
 too many effects	Слишком много эффектов.
 unexpected text after number	Лишний текст после числа.
 unknown attribute	Неизвестный параметр.
+Edge scroll speed	Скорость у края
