@@ -551,6 +551,37 @@
     ]
   },
   {
+    "file": "global/dlg/02900prison_warden.dlg",
+    "before_sha256": "54735beac016869bae90c72ca1b4ab86012f0f2da4b54f1e1e76486977438023",
+    "after_sha256": "eb0ed2faf2afe1c4c9605b65d95fb1f827dd9644b0a11c1e104a8ee09282edc9",
+    "fields": [
+      {
+        "record": "52",
+        "field": "text",
+        "before_sha256": "d09b3cddbe8870d31f50cea822a15a7bc466c4eff7cb6dab8ef42c234034cbdf",
+        "after": "Этот вор? Он здесь за мелкую кражу... Залог — 500 монет. Вы уверены, что хотите его внести?"
+      },
+      {
+        "record": "52",
+        "field": "female",
+        "before_sha256": "d09b3cddbe8870d31f50cea822a15a7bc466c4eff7cb6dab8ef42c234034cbdf",
+        "after": "Этот вор? Он здесь за мелкую кражу... Залог — 500 монет. Вы уверены, что хотите его внести?"
+      },
+      {
+        "record": "62",
+        "field": "text",
+        "before_sha256": "77a54626ed0bfcfd86a31c84894186655e0aec2e3af3db6b04751890dc57e209",
+        "after": "Этот головорез? Он здесь за нападение на одного из моряков в баре... Залог — 500 монет. Вы уверены, что хотите его внести?"
+      },
+      {
+        "record": "62",
+        "field": "female",
+        "before_sha256": "77a54626ed0bfcfd86a31c84894186655e0aec2e3af3db6b04751890dc57e209",
+        "after": "Этот головорез? Он здесь за нападение на одного из моряков в баре... Залог — 500 монет. Вы уверены, что хотите его внести?"
+      }
+    ]
+  },
+  {
     "file": "global/mes/gd_pc2m.mes",
     "before_sha256": "7cf8e386918d013934c792fec2a22affd11087983747dd38d34506a12d0d4f0f",
     "after_sha256": "e4c11f4cff1238d1f3071e5e021cf8da1f22fdb5ce2006df36676a27efb2df0b",
