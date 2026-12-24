@@ -98,4 +98,51 @@ text too long	Слишком длинный текст.
 too many effects	Слишком много эффектов.
 unexpected text after number	Лишний текст после числа.
 unknown attribute	Неизвестный параметр.
+%s more space is needed.	Не хватает %s.
+%s more space is needed. Clear a box or free some space.	Не хватает %s. Снимите галочку или освободите место.
+Free space could not be checked. Trying again…	Не удалось проверить свободное место. Пробуем снова…
+Movies cannot be installed safely on this type of drive.	На диск этого типа нельзя безопасно установить ролики.
+%s of %s	%s из %s
+%u MB	%u МБ
+%u.%u GB	%u,%u ГБ
+Cancel %d%%	Отменить: %d%%
+Checking…	Проверка…
+Created on this computer, 5 to 10 min	Создаются на этом компьютере, 5–10 мин
+D-pad: choose, change size  ·  %s: select  ·  %s: play	Крестовина: выбор и размер  ·  %s: подтвердить  ·  %s: играть
+Delete %s	Удалить: %s
+Delete %s?	Удалить %s?
+Deleting…	Удаление…
+Download %s	Скачать: %s
+Download and prepare	Скачать и подготовить
+Download. %s suits this screen	Скачиваются. Для этого экрана подходит %s
+Download. Best for this screen: %s	Скачать. Рекомендуем: %s
+Downloading in the background	Скачиваются в фоне
+Free %s	Свободно: %s
+If you stop, the maps already made are kept.	Если остановить, готовые карты сохранятся.
+Improve graphics?	Улучшить графику?
+Improved graphics files	Файлы улучшенной графики
+Improved movies are not available for download yet.	Улучшенные ролики пока нельзя скачать.
+Already installed	Уже установлены
+Local maps	Локальные карты
+Manage files…	Управление файлами…
+Movies	Ролики
+Movies %s	Ролики %s
+No connection	Нет соединения
+No connection. The downloaded part is kept.	Нет соединения. Скачанное сохранено.
+Not enough disk space.	Не хватает места на диске.
+Not installed	Не установлены
+Prepare %s	Подготовить: %s
+Prepare maps, add or delete movies.	Подготовка карт, загрузка и удаление роликов.
+Preparing improved graphics	Подготовка улучшенной графики
+Ready	Готово
+Refusing or changing the size deletes %s already received.	Отказ или другой размер удалит уже загруженное: %s.
+Suits this screen	Подходит для этого экрана
+The files could not be deleted.	Не удалось удалить файлы.
+The downloaded file is damaged.	Скачанный файл повреждён.
+Total %s  ·  Free %s	Всего: %s  ·  Свободно: %s
+Try again	Повторить
+You can change this later in Options > Graphics.	Изменить можно позже: «Настройки > Графика».
+You can play now: movies keep downloading in the background, maps continue at the next start.	Можно играть: ролики докачаются в фоне, создание карт возобновится при следующем запуске.
+You can play now: movies keep downloading in the background.	Можно играть: ролики докачаются в фоне.
+about %d min left	осталось около %d мин
 Edge scroll speed	Скорость у края

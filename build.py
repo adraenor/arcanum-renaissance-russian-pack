@@ -8,6 +8,8 @@ import sys
 import tempfile
 from zipfile import ZipFile
 
+from proofread import apply_proofreading
+
 ROOT = Path(__file__).resolve().parent
 BASE_SHA256 = "687d2819e84a1ad3a5e19fa3fe4b7d5bbf0f690a44ac6c835a965e819413e964"
 
@@ -31,7 +33,7 @@ def main():
         manifest = pack / "pack.json"
         meta = json.loads(manifest.read_text(encoding="utf-8"))
         meta.pop("files")
-        meta.update(version="1.0.5", minimum="2.6.0", maximum="2.9.9")
+        meta.update(version="1.0.6", minimum="2.6.0", maximum="2.9.9")
         manifest.write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
 
         overlay = ROOT / "translations"
@@ -44,6 +46,8 @@ def main():
             target = pack / path.relative_to(overlay)
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes(path.read_bytes())
+
+        apply_proofreading(pack, overlay / "proofread.json")
 
         subprocess.run([sys.executable, str(builder), str(pack), "--output", str(ROOT / "dist")],
                        check=True)
