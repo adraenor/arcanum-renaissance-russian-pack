@@ -26,6 +26,7 @@ Environment override	Задано переменной окружения
 Game language	Язык игры
 Generate (about 8 GB)	Создать (около 8 ГБ)
 Generate HD maps?	Создать HD-карты?
+LT + left (-) / right (+) · LB/RB (section)	LT + влево (-) / вправо (+) · LB/RB (раздел)
 LT + up/down: adjust points · LB/RB: switch sections	LT + вверх/вниз: распределить очки · LB/RB: сменить раздел
 Language change cancelled	Смена языка отменена
 Language change failed	Не удалось сменить язык
