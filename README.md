@@ -22,7 +22,9 @@ Use Python 3.10 or later, the original [1.0.1 ZIP](../../releases/download/v1.0.
 python3 build.py arcanum-ru-1.0.1.zip ../arcanum-modern
 ```
 
-The script checks the original ZIP against its pinned SHA-256, applies `translations/` in a temporary directory and runs the official pack builder. It preserves the original notices. Publish `dist/arcanum-ru-1.0.5.zip` and `dist/SHA256SUMS.txt` together, then update the Renaissance catalogue with the new metadata and checksum.
+The script checks the original ZIP against its pinned SHA-256, applies `translations/` in a temporary directory and runs the official pack builder. It preserves the original notices. The current unreleased proofreading layer applies only the 106 reviewed dialogue and message display fields, with exact before/after file hashes and exact before-field hashes; it fails rather than silently overwrite changed input. Existing interface rows and HD-files additions are unchanged.
+
+The build still labels this source as 1.0.5 for private validation; **do not replace the published 1.0.5 ZIP or its checksum.** A new version, review, immutable release and catalogue update are separate release steps. Run `python3 -B test_proofread.py` for the replacement checks.
 
 ## Credits
 
