@@ -32,6 +32,35 @@ Resume from Options > Graphics > Clearer local maps.	Продолжить мож
 Maps of towns and dungeons are made from your installed game files.	Карты городов и подземелий создаются из файлов установленной игры.
 Button label size	Размер надписей на кнопках
 Clearer local maps	Чёткие карты локаций
+Welcome to Arcanum Renaissance. Move with [LS] and point with [RS]. Confirm with [A] and go back with [B]. Press [View] to skip optional lessons.	Добро пожаловать в Arcanum Renaissance. Двигайтесь с помощью [LS], указывайте с помощью [RS]. Нажмите [A] для подтверждения, [B] для возврата или [View], чтобы пропустить необязательные уроки.
+Face the guard and interact [A]. Choose a reply with [D-pad] and confirm [A] to invite him along.	Повернитесь к стражнику и нажмите [A], чтобы взаимодействовать. Выберите ответ [D-pad] и подтвердите [A], чтобы позвать его с собой.
+Tilt [LS] to walk with the guard. Push it all the way to run. His portrait shows his health and fatigue.	Наклоните [LS], чтобы идти со стражником. Отклоните его до упора, чтобы бежать. На портрете стражника видны его здоровье и усталость.
+Zoom in with [RT] and out with [LT].	[RT] приближает, [LT] отдаляет.
+Press [Down] to open your inventory. Use [D-pad] to move between items.	Нажмите [Down], чтобы открыть инвентарь. Перемещайтесь между предметами [D-pad].
+Select the search box [A]. On Steam Deck, press [Steam] + [DeckX] together to type. Clear the search afterwards.	Выберите поле поиска [A]. На Steam Deck для ввода нажмите [Steam] + [DeckX] одновременно. Затем очистите поиск.
+Point at Weapons with [RS] and confirm [A] to filter your pack.	Наведите [RS] на «Оружие» и подтвердите [A], чтобы отфильтровать рюкзак.
+Select All [A], then point at an item with [RS] to read its details.	Выберите «Все» [A], затем наведите [RS] на предмет, чтобы прочитать подробности.
+Close your pack [B]. Hold [LB], then squeeze [LT] to see the second set of quick slots.	Закройте рюкзак [B]. Удерживайте [LB], затем нажмите [LT], чтобы увидеть второй набор быстрых ячеек.
+Point at the small link on the guard’s portrait with [RS] and confirm [A] to detach him.	Наведите [RS] на маленькое звено на портрете стражника и подтвердите [A], чтобы отделить его.
+Press L3 to switch to the guard, then move him towards the fireplace with [LS].	Нажмите L3, чтобы переключиться на стражника, и подведите его к камину [LS].
+Press [Right] to open the island map.	Нажмите [Right], чтобы открыть карту острова.
+Use [LT] / [RT] to zoom on the map. Pan with [LS] and point with [RS].	Масштабируйте карту [LT] / [RT]. Двигайте её [LS], указывайте [RS].
+Close the map [B]. Press [Up] to open the journal.	Закройте карту [B]. Нажмите [Up], чтобы открыть журнал.
+Open Quests [A]. Point at In progress with [RS] and confirm [A] to filter the list.	Откройте «Квесты» [A]. Наведите [RS] на «В процессе» и подтвердите [A], чтобы отфильтровать список.
+Close the journal [B]. Press [Left] to open your character sheet. Switch sections with [LB] / [RB].	Закройте журнал [B]. Нажмите [Left], чтобы открыть лист персонажа. Разделы переключаются [LB] / [RB].
+Close your sheet [B]. Hold [RB], point at Magic and release. Highlight Agility of Fire, open quick slots [X], choose slot two and confirm [A].	Закройте лист персонажа [B]. Удерживайте [RB], наведите на «Магия» и отпустите. Выделите «Подвижность Огня», откройте быстрые ячейки [X], выберите вторую ячейку и подтвердите [A].
+Go back [B] and open Skills with [RB] wheel. Highlight Pick Pocket, open quick slots [X] and confirm slot three [A].	Вернитесь [B] и откройте раздел «Навыки» через круговое меню [RB]. Выделите «Воровство», откройте быстрые ячейки [X] и подтвердите третью ячейку [A].
+Close the panel [B]. Hold [RB], point at Schematics and release to see crafting components.	Закройте панель [B]. Удерживайте [RB], наведите на «Схемы» и отпустите, чтобы увидеть компоненты для создания предметов.
+Go back [B] and choose Rest from [RB] wheel to see how long you can rest.	Вернитесь [B] и выберите «Отдых» в круговом меню [RB], чтобы узнать, сколько можно отдыхать.
+The exits are open. Press [Right]. Mark a route east with [RS] and confirm [A]. Select Follow the plotted route [A].	Выходы открыты. Нажмите [Right]. Отметьте маршрут на восток [RS] и подтвердите [A]. Выберите «Следовать маршруту» [A].
+Move east with [LS] to find the three wolves. Use the top face button [Y] to enter combat. Stay in turn-based mode.	Идите на восток [LS], чтобы найти трёх волков. Верхней кнопкой [Y] начните бой. Оставайтесь в пошаговом режиме.
+Click [R3] to cycle targets. Attack [A], then click [L3] to end your turn.	Нажмите [R3], чтобы переключать цели. Атакуйте [A], затем нажмите [L3], чтобы закончить ход.
+Point at the highlighted companion control with [RS] and confirm [A] to switch between manual and automatic turns.	Наведите [RS] на подсвеченный переключатель управления последователями и подтвердите [A], чтобы переключаться между ручными и автоматическими ходами.
+Point at the combat log with [RS] and open it [A] to review attacks. Defeat all three wolves.	Наведите [RS] на журнал боя и откройте его [A], чтобы просмотреть атаки. Победите всех трёх волков.
+[LS]: pan · LT / RT: zoom	[LS]: двигать камеру · LT / RT: масштаб
+%s: quick slot. %s: use or transfer. L3: take all, end turn or switch member. R3: next target. Inventory: LT/RT filter. Map: [LS]. %s / %s / Start: skip a movie.	%s: быстрая ячейка. %s: использовать или передать. L3: забрать всё, завершить ход или сменить персонажа. R3: следующая цель. Инвентарь: LT/RT — фильтр. Карта: [LS]. %s / %s / Start: пропустить ролик.
+Next character (Tab)	Следующий персонаж (Tab)
+LT + left (-) / right (+) · LB/RB (member) · RT (section)	LT + влево (-) / вправо (+) · LB/RB (герой) · RT (раздел)
 LT + left (-) / right (+) · LB/RB (section)	LT + влево (-) / вправо (+) · LB/RB (раздел)
 LT + up/down: adjust points · LB/RB: switch sections	LT + вверх/вниз: распределить очки · LB/RB: сменить раздел
 Language change cancelled	Смена языка отменена
