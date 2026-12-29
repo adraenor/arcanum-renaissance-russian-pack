@@ -106,7 +106,10 @@ Critical failure severity	Тяжесть критической неудачи
 Critical hit chance	Шанс критического удара
 Critical hit severity	Сила критического удара
 Electrical resistance	Сопротивление электричеству
-End turn	Завершить ход
+End turn	Конец хода
+Allies: AI	Отряд: ИИ
+Allies: you	Отряд: вы
+Log	Журнал
 Enemy turn	Ход противника
 Experience gain	Получаемый опыт
 Fatigue	Усталость
