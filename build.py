@@ -38,8 +38,12 @@ def main():
 
         overlay = ROOT / "translations"
         interface = pack / "interface.tsv"
-        interface.write_bytes(interface.read_bytes().rstrip(b"\r\n") + b"\n"
-                              + (overlay / "interface.tsv").read_bytes())
+        added = (overlay / "interface.tsv").read_bytes()
+        # An added row replaces the original translation of the same key.
+        keys = {row.split(b"\t")[0] for row in added.splitlines()}
+        kept = [row for row in interface.read_bytes().splitlines()
+                if row.split(b"\t")[0] not in keys]
+        interface.write_bytes(b"\n".join(kept) + b"\n" + added)
         for path in sorted(overlay.rglob("*")):
             if path.suffix not in {".mes", ".dlg"}:
                 continue
