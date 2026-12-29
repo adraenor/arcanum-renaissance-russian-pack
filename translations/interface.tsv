@@ -165,7 +165,11 @@ Download. Best for this screen: %s	Из интернета. Рекомендуе
 Downloading in the background	Фоновая загрузка
 Free %s	Свободно: %s
 If you stop, the maps already made are kept.	Если остановить, готовые карты сохранятся.
+Advanced	Дополнительно
 Improve graphics?	Улучшить графику?
+Without movies	Без роликов
+If you continue without installing, you will not be asked again. You can download later in Options > Graphics.	Если продолжить без установки, вопрос больше не появится. Скачать можно позже: «Настройки > Графика».
+You can play. To continue the download, open Options > Graphics.	Можно играть. Чтобы продолжить загрузку, откройте «Настройки > Графика».
 Improved graphics files	Файлы улучшенной графики
 Improved movies are not available for download yet.	Улучшенные ролики пока нельзя скачать.
 Already installed	Уже установлено
@@ -195,6 +199,20 @@ Edge scroll speed	Скорость у края
 Character portraits	Портреты персонажей
 Item icons	Значки предметов
 Videos	Ролики
+HD files cannot be installed safely on this type of drive.	На этот тип диска нельзя безопасно установить файлы HD.
+movies	ролики
+portraits	портреты
+story slides	сюжетные иллюстрации
+world map	карта мира
+In HD: %s.	В HD: %s.
+Nothing can be downloaded: the system did not start ArcanumModern/hd/hd-media-helper. Allow it to run, then start the game again.	Скачать ничего нельзя: система не запустила ArcanumModern/hd/hd-media-helper. Разрешите его запуск и начните игру заново.
+The places you walk through keep their original graphics.	Места, по которым вы ходите, остаются с оригинальной графикой.
+Refusing deletes %s already received.	При отказе удалится уже полученное: %s.
+The movies need %s more space. The pictures will be installed now.	Для роликов не хватает %s. Картинки установятся сейчас.
+Downloading	Загрузка
+You can play now: the download continues in the background.	Можно играть: загрузка продолжится в фоне.
+Pictures	Картинки
+Nothing is available for download yet.	Скачивать пока нечего.
 Story slides	Сюжетные иллюстрации
 World map	Карта мира
 Detailed local maps	Подробные локальные карты
@@ -215,3 +233,5 @@ Previous party member	Предыдущий персонаж группы
 Next party member	Следующий персонаж группы
 Convert to HD	Преобразовать в HD
 HD map ready	HD-карта готова
+Older releases	Предыдущие версии
+Visit project	Страница проекта
