@@ -212,3 +212,24 @@ Previous party member	Предыдущий персонаж группы
 Next party member	Следующий персонаж группы
 Convert to HD	Преобразовать в HD
 HD map ready	HD-карта готова
+Item menu · LB/RB: member · LT/RT: filter	Действия · LB/RB: персонаж · LT/RT: фильтр
+Item menu · LT/RT: filter	Действия · LT/RT: фильтр
+Give to %s	Передать — %s
+small	малый
+medium	средний
+large	большой
+Requires %s %s (%s has %s).	Требуется %s %s (%s — %s).
+Not during combat.	В бою нельзя.
+%s cannot take this item.	%s не может взять этот предмет.
+Size: %s. Size worn by %s: %s.	Размер: %s. Персонаж %s носит размер: %s.
+%s cannot use this item.	%s не может использовать этот предмет.
+Low strength	Недостаточно силы
+%s: %d. The weapon needs %d. Each missing point takes 5 off the chance to hit. Damage and speed do not change.	%s: %d. Для оружия требуется %d. За каждое недостающее очко шанс попадания снижается на 5. Урон и скорость не меняются.
+Equip	Надеть
+Take off	Снять
+Read	Прочитать
+Use	Использовать
+Send to	Передать
+Drop	Выбросить
+Return to your inventory. Highlight the potion and open its menu [X]. Choose Assign quick slot [A], then confirm the first slot [A].	Вернитесь в инвентарь. Выделите зелье и откройте его меню [X]. Выберите «Назначить быструю ячейку» [A] и подтвердите первую ячейку [A].
+%s: item menu or quick slot. %s: use or transfer. L3: take all, end turn or switch member. R3: next target. Inventory: LT/RT filter. Map: [LS]. %s / %s / Start: skip a movie.	%s: меню предмета или быстрая ячейка. %s: использовать или передать. L3: взять всё, завершить ход или сменить персонажа. R3: следующая цель. Инвентарь: LT/RT — фильтр. Карта: [LS]. %s / %s / Start: пропустить ролик.
