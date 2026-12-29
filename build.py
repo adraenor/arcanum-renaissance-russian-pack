@@ -41,7 +41,7 @@ def main():
         interface.write_bytes(interface.read_bytes().rstrip(b"\r\n") + b"\n"
                               + (overlay / "interface.tsv").read_bytes())
         for path in sorted(overlay.rglob("*")):
-            if path.suffix not in {".mes", ".dlg"}:
+            if path.suffix not in {".mes", ".dlg", ".srt"}:
                 continue
             target = pack / path.relative_to(overlay)
             target.parent.mkdir(parents=True, exist_ok=True)

@@ -1,6 +1,6 @@
 # Russian language pack for Arcanum Renaissance
 
-The pack translates the interface and the Arcanum campaign, including the tutorial and Woodland House. Voices stay in English.
+The pack translates the interface and the Arcanum campaign, including the tutorial and Woodland House. Voices stay in English; Russian subtitles cover the cinematics and ending slides on Renaissance versions that support subtitles.
 
 ## Install
 
@@ -27,6 +27,8 @@ python3 build.py arcanum-ru-1.0.1.zip ../arcanum-modern
 ```
 
 The script checks the original ZIP against its pinned SHA-256, applies `translations/` in a temporary directory and runs the official pack builder. It preserves the original notices. The proofreading layer updates only the dialogue and message display fields listed in `translations/proofread.json`, with exact before/after file hashes and exact before-field hashes; it fails rather than silently overwrite changed input. Existing interface rows and HD-files additions are unchanged.
+
+Subtitles are UTF-8 SubRip files in `translations/module/movies/` and `translations/module/sound/speech/slide/`, named after the media they caption. Building them needs a Renaissance checkout whose pack builder accepts `.srt` files ([arcanum-modern#202](https://github.com/adraenor/arcanum-modern/pull/202)). Launchers without subtitle support reject a pack that contains them, so the release that ships them must set `minimum` to the first Renaissance version with subtitles.
 
 Run `python3 -B test_proofread.py` for the replacement checks. After exact review and acceptance, publish `dist/arcanum-ru-1.0.7.zip` and `dist/SHA256SUMS.txt` as a new immutable 1.0.7 release, then update the Renaissance catalogue separately. **Do not replace a published ZIP or its checksum.**
 
