@@ -235,3 +235,32 @@ Convert to HD	Преобразовать в HD
 HD map ready	HD-карта готова
 Older releases	Предыдущие версии
 Visit project	Страница проекта
+Subtitles	Субтитры
+Movies and ending slides.	Ролики и финальные слайды.
+Item menu · LB/RB: member · LT/RT: filter	Действия · LB/RB: персонаж · LT/RT: фильтр
+Item menu · LT/RT: filter	Действия · LT/RT: фильтр
+Give to %s	Передать — %s
+small	малый
+medium	средний
+large	большой
+Requires %s %s (%s has %s).	Требуется %s %s (%s — %s).
+Not during combat.	В бою нельзя.
+%s cannot take this item.	%s не может взять этот предмет.
+Size: %s. Size worn by %s: %s.	Размер: %s. Персонаж %s носит размер: %s.
+%s cannot use this item.	%s не может использовать этот предмет.
+Low strength	Недостаточно силы
+%s: %d. The weapon needs %d. Each missing point takes 5 off the chance to hit. Damage and speed do not change.	%s: %d. Для оружия требуется %d. За каждое недостающее очко шанс попадания снижается на 5. Урон и скорость не меняются.
+Equip	Надеть
+Take off	Снять
+Read	Прочитать
+Use	Использовать
+Send to	Передать
+Drop	Выбросить
+Return to your inventory. Highlight the potion and open its menu [X]. Choose Assign quick slot [A], then confirm the first slot [A].	Вернитесь в инвентарь. Выделите зелье и откройте его меню [X]. Выберите «Назначить быструю ячейку» [A] и подтвердите первую ячейку [A].
+%s: item menu or quick slot. %s: use or transfer. L3: take all, end turn or switch member. R3: next target. Inventory: LT/RT filter. Map: [LS]. %s / %s / Start: skip a movie.	%s: меню предмета или быстрая ячейка. %s: использовать или передать. L3: взять всё, завершить ход или сменить персонажа. R3: следующая цель. Инвентарь: LT/RT — фильтр. Карта: [LS]. %s / %s / Start: пропустить ролик.
+In your inventory, right-click the stack of gold coins. Under Send to, choose the guard. Set the amount and confirm.	В инвентаре щёлкните правой кнопкой мыши по стопке золотых монет. В разделе «Передать» выберите стражника. Укажите количество и подтвердите передачу.
+Highlight the gold coins and open the item menu with the left face button [X]. Under Send to, select the guard [A]. Set the amount and confirm [A].	Выделите золотые монеты и откройте меню левой лицевой кнопкой [X]. В разделе «Передать» выберите стражника [A]. Укажите количество и подтвердите передачу [A].
+Highlight the potion and open its menu [X]. Choose Assign quick slot [A], then confirm the first slot [A].	Выделите зелье и откройте его меню [X]. Выберите «Назначить быструю ячейку» [A] и подтвердите первую ячейку [A].
+Points spent %d/5 · Rank %d/20 · Modifier %+d	Вложено очков %d/5 · Ранг %d/20 · Модификатор %+d
+Next point · Requires %s %d · Gain %+d	Следующее очко · Требуется %s %d · Прирост %+d
+No immediate gain. Repeat the action to spend the point.	Сейчас навык не улучшится. Повторите действие, чтобы потратить очко.

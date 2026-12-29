@@ -48,7 +48,7 @@ def main():
         manifest = pack / "pack.json"
         meta = json.loads(manifest.read_text(encoding="utf-8"))
         meta.pop("files")
-        meta.update(version="1.0.7", minimum="2.6.0", maximum="2.9.9")
+        meta.update(version="1.0.8", minimum="2.7.4", maximum="2.9.9")
         manifest.write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
 
         overlay = ROOT / "translations"
@@ -56,7 +56,7 @@ def main():
         interface.write_bytes(merge_interface(
             interface.read_bytes(), (overlay / "interface.tsv").read_bytes()))
         for path in sorted(overlay.rglob("*")):
-            if path.suffix not in {".mes", ".dlg"}:
+            if path.suffix not in {".mes", ".dlg", ".srt"}:
                 continue
             target = pack / path.relative_to(overlay)
             target.parent.mkdir(parents=True, exist_ok=True)
