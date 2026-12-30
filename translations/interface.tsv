@@ -179,6 +179,8 @@ Movies	Ролики
 Movies %s	Ролики %s
 No connection	Нет соединения
 No connection. The downloaded part is kept.	Нет соединения. Скачанное сохранено.
+High demand, try again later	Высокая нагрузка, попробуйте позже
+The downloaded part is kept.	Скачанное сохранено.
 Not enough disk space.	Не хватает места на диске.
 Not installed	Не установлено
 Prepare %s	Подготовить: %s
