@@ -106,7 +106,10 @@ Critical failure severity	Тяжесть критической неудачи
 Critical hit chance	Шанс критического удара
 Critical hit severity	Сила критического удара
 Electrical resistance	Сопротивление электричеству
-End turn	Завершить ход
+End turn	Конец хода
+Allies: AI	Отряд: ИИ
+Allies: you	Отряд: вы
+Log	Журнал
 Enemy turn	Ход противника
 Experience gain	Получаемый опыт
 Fatigue	Усталость
@@ -162,7 +165,11 @@ Download. Best for this screen: %s	Из интернета. Рекомендуе
 Downloading in the background	Фоновая загрузка
 Free %s	Свободно: %s
 If you stop, the maps already made are kept.	Если остановить, готовые карты сохранятся.
+Advanced	Дополнительно
 Improve graphics?	Улучшить графику?
+Without movies	Без роликов
+If you continue without installing, you will not be asked again. You can download later in Options > Graphics.	Если продолжить без установки, вопрос больше не появится. Скачать можно позже: «Настройки > Графика».
+You can play. To continue the download, open Options > Graphics.	Можно играть. Чтобы продолжить загрузку, откройте «Настройки > Графика».
 Improved graphics files	Файлы улучшенной графики
 Improved movies are not available for download yet.	Улучшенные ролики пока нельзя скачать.
 Already installed	Уже установлено
@@ -192,6 +199,20 @@ Edge scroll speed	Скорость у края
 Character portraits	Портреты персонажей
 Item icons	Значки предметов
 Videos	Ролики
+HD files cannot be installed safely on this type of drive.	На этот тип диска нельзя безопасно установить файлы HD.
+movies	ролики
+portraits	портреты
+story slides	сюжетные иллюстрации
+world map	карта мира
+In HD: %s.	В HD: %s.
+Nothing can be downloaded: the system did not start ArcanumModern/hd/hd-media-helper. Allow it to run, then start the game again.	Скачать ничего нельзя: система не запустила ArcanumModern/hd/hd-media-helper. Разрешите его запуск и начните игру заново.
+The places you walk through keep their original graphics.	Места, по которым вы ходите, остаются с оригинальной графикой.
+Refusing deletes %s already received.	При отказе удалится уже полученное: %s.
+The movies need %s more space. The pictures will be installed now.	Для роликов не хватает %s. Картинки установятся сейчас.
+Downloading	Загрузка
+You can play now: the download continues in the background.	Можно играть: загрузка продолжится в фоне.
+Pictures	Картинки
+Nothing is available for download yet.	Скачивать пока нечего.
 Story slides	Сюжетные иллюстрации
 World map	Карта мира
 Detailed local maps	Подробные локальные карты
@@ -212,6 +233,37 @@ Previous party member	Предыдущий персонаж группы
 Next party member	Следующий персонаж группы
 Convert to HD	Преобразовать в HD
 HD map ready	HD-карта готова
+Older releases	Предыдущие версии
+Visit project	Страница проекта
+Subtitles	Субтитры
+Movies and ending slides.	Ролики и финальные слайды.
+Item menu · LB/RB: member · LT/RT: filter	Действия · LB/RB: персонаж · LT/RT: фильтр
+Item menu · LT/RT: filter	Действия · LT/RT: фильтр
+Give to %s	Передать — %s
+small	малый
+medium	средний
+large	большой
+Requires %s %s (%s has %s).	Требуется %s %s (%s — %s).
+Not during combat.	В бою нельзя.
+%s cannot take this item.	%s не может взять этот предмет.
+Size: %s. Size worn by %s: %s.	Размер: %s. Персонаж %s носит размер: %s.
+%s cannot use this item.	%s не может использовать этот предмет.
+Low strength	Недостаточно силы
+%s: %d. The weapon needs %d. Each missing point takes 5 off the chance to hit. Damage and speed do not change.	%s: %d. Для оружия требуется %d. За каждое недостающее очко шанс попадания снижается на 5. Урон и скорость не меняются.
+Equip	Надеть
+Take off	Снять
+Read	Прочитать
+Use	Использовать
+Send to	Передать
+Drop	Выбросить
+Return to your inventory. Highlight the potion and open its menu [X]. Choose Assign quick slot [A], then confirm the first slot [A].	Вернитесь в инвентарь. Выделите зелье и откройте его меню [X]. Выберите «Назначить быструю ячейку» [A] и подтвердите первую ячейку [A].
+%s: item menu or quick slot. %s: use or transfer. L3: take all, end turn or switch member. R3: next target. Inventory: LT/RT filter. Map: [LS]. %s / %s / Start: skip a movie.	%s: меню предмета или быстрая ячейка. %s: использовать или передать. L3: взять всё, завершить ход или сменить персонажа. R3: следующая цель. Инвентарь: LT/RT — фильтр. Карта: [LS]. %s / %s / Start: пропустить ролик.
+In your inventory, right-click the stack of gold coins. Under Send to, choose the guard. Set the amount and confirm.	В инвентаре щёлкните правой кнопкой мыши по стопке золотых монет. В разделе «Передать» выберите стражника. Укажите количество и подтвердите передачу.
+Highlight the gold coins and open the item menu with the left face button [X]. Under Send to, select the guard [A]. Set the amount and confirm [A].	Выделите золотые монеты и откройте меню левой лицевой кнопкой [X]. В разделе «Передать» выберите стражника [A]. Укажите количество и подтвердите передачу [A].
+Highlight the potion and open its menu [X]. Choose Assign quick slot [A], then confirm the first slot [A].	Выделите зелье и откройте его меню [X]. Выберите «Назначить быструю ячейку» [A] и подтвердите первую ячейку [A].
+Points spent %d/5 · Rank %d/20 · Modifier %+d	Вложено очков %d/5 · Ранг %d/20 · Модификатор %+d
+Next point · Requires %s %d · Gain %+d	Следующее очко · Требуется %s %d · Прирост %+d
+No immediate gain. Repeat the action to spend the point.	Сейчас навык не улучшится. Повторите действие, чтобы потратить очко.
 Movement keys move you.	Клавиши двигают персонажа.
 Movement keys pan the view.	Клавиши двигают камеру.
 HD	HD

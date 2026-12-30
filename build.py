@@ -13,6 +13,21 @@ from proofread import apply_proofreading
 ROOT = Path(__file__).resolve().parent
 BASE_SHA256 = "687d2819e84a1ad3a5e19fa3fe4b7d5bbf0f690a44ac6c835a965e819413e964"
 
+# Rows of the original release that translations/interface.tsv replaces.
+REPLACED = {b"Advanced"}
+
+
+def merge_interface(original, added):
+    def key(row):
+        return row.split(b"\t")[0]
+
+    keys = {key(row) for row in added.splitlines() if row and not row.startswith(b"#")}
+    kept = [row for row in original.rstrip(b"\r\n").splitlines() if key(row) not in REPLACED]
+    repeated = keys & {key(row) for row in kept if row}
+    if repeated or not REPLACED <= keys:
+        raise ValueError(f"Unexpected interface rows: {sorted(repeated | (REPLACED - keys))}")
+    return b"\n".join(kept) + b"\n" + added
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -33,15 +48,15 @@ def main():
         manifest = pack / "pack.json"
         meta = json.loads(manifest.read_text(encoding="utf-8"))
         meta.pop("files")
-        meta.update(version="1.0.7", minimum="2.6.0", maximum="2.9.9")
+        meta.update(version="1.0.8", minimum="2.7.4", maximum="2.9.9")
         manifest.write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
 
         overlay = ROOT / "translations"
         interface = pack / "interface.tsv"
-        interface.write_bytes(interface.read_bytes().rstrip(b"\r\n") + b"\n"
-                              + (overlay / "interface.tsv").read_bytes())
+        interface.write_bytes(merge_interface(
+            interface.read_bytes(), (overlay / "interface.tsv").read_bytes()))
         for path in sorted(overlay.rglob("*")):
-            if path.suffix not in {".mes", ".dlg"}:
+            if path.suffix not in {".mes", ".dlg", ".srt"}:
                 continue
             target = pack / path.relative_to(overlay)
             target.parent.mkdir(parents=True, exist_ok=True)

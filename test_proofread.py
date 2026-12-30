@@ -5,6 +5,7 @@ from pathlib import Path
 import tempfile
 import unittest
 
+from build import merge_interface
 from proofread import apply_proofreading, digest, revise
 
 RAW = b"// untouched\r\n{10}{Old 7 @i1@}{Alternate}{0}{0}{g:condition}{effect}\r\n{20}{Keep}{Same}{0}{0}{}{}\r\n"
@@ -87,6 +88,15 @@ class ProofreadTests(unittest.TestCase):
             source.write_text(json.dumps([entry()]))
             apply_proofreading(root, source)
             self.assertEqual(file.read_bytes(), AFTER)
+
+    def test_only_the_named_interface_row_is_replaced(self):
+        original = b"Advanced\told\r\nInstall\tkept\r\n"
+        self.assertEqual(merge_interface(original, b"Advanced\tnew\nAdded\trow\n"),
+                         b"Install\tkept\nAdvanced\tnew\nAdded\trow\n")
+        with self.assertRaisesRegex(ValueError, "Install"):
+            merge_interface(original, b"Advanced\tnew\nInstall\tchanged\n")
+        with self.assertRaisesRegex(ValueError, "Advanced"):
+            merge_interface(original, b"Added\trow\n")
 
 
 if __name__ == "__main__":
