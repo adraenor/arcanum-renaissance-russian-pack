@@ -201,7 +201,8 @@ Edge scroll speed	Скорость у края
 Character portraits	Портреты персонажей
 Item icons	Значки предметов
 Videos	Ролики
-HD files cannot be installed safely on this type of drive.	На этот тип диска нельзя безопасно установить файлы HD.
+HD files cannot be installed safely on this type of drive.	На этот тип диска нельзя безопасно установить HD-текстуры.
+HD textures cannot be installed safely on this type of drive.	На этот тип диска нельзя безопасно установить HD-текстуры.
 movies	ролики
 portraits	портреты
 story slides	сюжетные иллюстрации
@@ -278,13 +279,13 @@ Applying original textures…	Включаются оригинальные те
 Applying HD textures…	Включаются HD-текстуры…
 Using original textures while Improved graphics is off.	Показаны оригинальные текстуры: улучшенная графика отключена.
 Install a compatible texture pack to use HD.	Для HD установите совместимый пакет текстур.
-This display mode does not support HD textures.	Этот режим экрана не поддерживает HD-текстуры.
+This display mode does not support the HD world.	Этот режим экрана не поддерживает HD-мир.
 Using original textures: this scene does not support HD.	Показаны оригинальные текстуры: эта сцена не поддерживает HD.
 Using original textures: not enough memory for HD.	Показаны оригинальные текстуры: для HD не хватает памяти.
 Using original textures while the HD scene is prepared.	Показаны оригинальные текстуры, пока готовится HD-сцена.
-Using original textures: HD textures are unavailable.	Показаны оригинальные текстуры: HD-текстуры недоступны.
+Using original textures: the HD world is unavailable.	Показаны оригинальные текстуры: HD-мир недоступен.
 HD rendering will resume after the display resets.	HD-режим вернётся после перезапуска экрана.
-HD textures are not available yet.	HD-текстуры пока недоступны.
+The HD world is not available yet.	HD-мир пока недоступен.
 Graphics: Classic / HD	Графика: классика / HD
 Turn on Improved graphics in Options to switch world textures.	Чтобы сменить текстуры мира, включите улучшенную графику в настройках.
 Clearer portraits, item icons and movies replace the originals when they are installed.	Более чёткие портреты, значки предметов и ролики заменяют исходные, если установлены.
@@ -295,9 +296,9 @@ Delete?	Удалить?
 Download all	Скачать всё
 Everything is installed  ·  Free %s	Всё установлено  ·  Свободно %s
 HD artwork	HD-арт
-HD files	HD-файлы
+HD textures	HD-текстуры
 HD movies	HD-видео
-HD world textures	HD-текстуры мира
+HD world	HD-мир
 Incomplete, %s	Скачано не всё: %s
 Installed, %s	Установлено: %s
 Not available yet	Пока недоступно
@@ -305,6 +306,6 @@ Off brings back the original look.	Если выключить, игра выг�
 Portraits, story slides	Портреты, слайды сюжета
 Press again to delete %s.	Нажмите ещё раз, чтобы удалить %s.
 Ready, %s	Готово: %s
-The original look. HD files are kept.	Исходный вид. HD-файлы сохранены.
+The original look. HD textures are kept.	Исходный вид. HD-текстуры сохранены.
 Turn on Improved graphics first.	Сначала включите улучшенную графику.
 You can play during the download.	Во время загрузки можно играть.
