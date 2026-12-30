@@ -48,7 +48,7 @@ def main():
         manifest = pack / "pack.json"
         meta = json.loads(manifest.read_text(encoding="utf-8"))
         meta.pop("files")
-        meta.update(version="1.0.9", minimum="2.7.4", maximum="2.9.9")
+        meta.update(version="1.0.10", minimum="2.7.4", maximum="2.9.9")
         manifest.write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
 
         overlay = ROOT / "translations"
