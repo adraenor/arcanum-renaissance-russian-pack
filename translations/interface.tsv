@@ -309,3 +309,12 @@ Ready, %s	Готово: %s
 The original look. HD textures are kept.	Исходный вид. HD-текстуры сохранены.
 Turn on Improved graphics first.	Сначала включите улучшенную графику.
 You can play during the download.	Во время загрузки можно играть.
+Install and convert	Установить и перенести
+Without UAP	Без UAP
+We strongly recommend installing UAP and converting your saves.	Настоятельно рекомендуем установить UAP и перенести сохранения.
+Future releases will require UAP with Race Mod and Hotfixes. Playing without them is discouraged.	В следующих версиях UAP с Race Mod и Hotfixes станет обязательным. Играть без них не рекомендуется.
+Saves found. Conversion is experimental. You may encounter blocked quests or a different ending. Originals are kept. A new campaign is safest. Allow 2 GB plus room for copies. Rebuild HD maps afterwards.	Найдены сохранения. Перенос экспериментальный. Некоторые задания могут стать непроходимыми, а концовка — измениться. Оригиналы сохранятся. Надёжнее начать новую кампанию. Нужно 2 ГБ и место для копий. Создайте HD-карты заново.
+Converting saved games	Перенос сохранений
+Load a copy marked UAP. Your original saves are unchanged.	Загрузите копию с пометкой UAP. Исходные сохранения не изменены.
+Some saves need review or could not be converted. Check report.json in save-backups.	Часть сохранений требует проверки или не перенесена. См. report.json в папке save-backups.
+Installation or conversion failed. Keep your original saves and try again.	Не удалось установить патч или перенести сохранения. Сохраните оригиналы и повторите попытку.
